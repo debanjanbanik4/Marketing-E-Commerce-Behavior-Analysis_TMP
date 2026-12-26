@@ -1,5 +1,6 @@
 # 📊 Marketing & E-commerce Analytics – Data Science Project
-
+## Author
+**Debanjan Banik**
 ## 🎯 Project Overview
 
 This project focuses on performing comprehensive Exploratory Data Analysis (EDA) and advanced analytics on a Marketing & E-commerce dataset using Python.
