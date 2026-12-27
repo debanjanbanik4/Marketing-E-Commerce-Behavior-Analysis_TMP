@@ -1,4 +1,4 @@
-# 📊 Marketing & E-commerce Analytics – Data Science Project
+# 📊 Marketing & E-commerce Behaviour Analysis – Data Science Project
 ## Author
 **Debanjan Banik**
 ## 🎯 Project Overview
